@@ -1,0 +1,10 @@
+# Secrets
+.env
+
+# Recordings of people's conversations
+sessions/
+
+# Installed programs
+.venv/
+python/
+__pycache__/
